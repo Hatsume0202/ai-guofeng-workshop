@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI国风绘画创意工坊 - 当千年笔墨遇见AI算法，探索AI与中国传统文化的融合">
+    <title>AI国风绘画创意工坊 | AI Chinese Painting Workshop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== 导航栏 ==================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">🎨</span>
+                <span class="logo-text">AI国风创意工坊</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">首页</a></li>
+                    <li><a href="#gallery" class="nav-link">画风鉴赏</a></li>
+                    <li><a href="#workshop" class="nav-link">创意工坊</a></li>
+                    <li><a href="#about" class="nav-link">关于</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== 首页 Hero 区 ==================== -->
+    <section class="hero section" id="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <!-- 印章装饰 -->
+                <div class="seal-decoration">AI</div>
+                <h1 class="hero-title">
+                    <span class="title-sub">AI国风绘画</span>
+                    <span class="title-main">创意工坊</span>
+                </h1>
+                <p class="hero-slogan">当千年笔墨遇见AI算法</p>
+                <p class="hero-desc">
+                    探索中国传统绘画与人工智能的跨界融合，让千年国粹在数字时代焕发新生
+                </p>
+                <div class="hero-actions">
+                    <a href="#gallery" class="btn btn-primary">探索画风</a>
+                    <a href="#workshop" class="btn btn-outline">创意体验</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- 使用CSS绘制的装饰山水元素 -->
+                <div class="ink-mountain">
+                    <div class="mountain m1"></div>
+                    <div class="mountain m2"></div>
+                    <div class="mountain m3"></div>
+                    <div class="mist"></div>
+                    <div class="sun-circle"></div>
+                </div>
+            </div>
+        </div>
+        <!-- 云纹装饰 -->
+        <div class="cloud-decoration cloud-left"></div>
+        <div class="cloud-decoration cloud-right"></div>
+        <!-- 滚动指示 -->
+        <div class="scroll-indicator">
+            <span>向下滚动</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 画风鉴赏区 ==================== -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">· 传世丹青 ·</span>
+                <h2 class="section-title">画风鉴赏</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-dot">◆</span>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="section-desc">探索中国传统绘画的六大经典风格，感受千年艺术的独特魅力</p>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- 卡片由 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 创意工坊互动区 ==================== -->
+    <section class="workshop section" id="workshop">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">· 妙笔生花 ·</span>
+                <h2 class="section-title">AI创意工坊</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-dot">◆</span>
+                    <span class="divider-line"></span>
+                </div>
+                <p class="section-desc">选择心仪的风格，输入您的灵感关键词，让AI为您创作一幅独一无二的国风画作</p>
+            </div>
+
+            <div class="workshop-form fade-in">
+                <div class="form-container">
+                    <div class="form-group">
+                        <label for="styleSelect" class="form-label">
+                            <span class="label-icon">🖌</span> 选择画风
+                        </label>
+                        <div class="select-wrapper">
+                            <select id="styleSelect" class="form-select">
+                                <option value="shanshui">山水画 · Shanshui</option>
+                                <option value="huanniao">花鸟画 · Flower-and-Bird</option>
+                                <option value="renwu">人物画 · Figure Painting</option>
+                                <option value="shuimo">水墨画 · Ink Wash</option>
+                                <option value="gongbi">工笔画 · Gongbi</option>
+                                <option value="xieyi">写意画 · Freehand</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="keywordInput" class="form-label">
+                            <span class="label-icon">✍</span> 输入关键词
+                        </label>
+                        <input type="text" id="keywordInput" class="form-input"
+                               placeholder="输入您想描绘的意象，如：青山、明月、竹林、溪流..."
+                               maxlength="20">
+                    </div>
+                    <button class="btn btn-generate" id="generateBtn">
+                        <span class="btn-text">生成画作</span>
+                        <span class="btn-icon">✨</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 生成结果展示区 -->
+            <div class="workshop-result" id="workshopResult">
+                <div class="result-placeholder" id="resultPlaceholder">
+                    <div class="placeholder-icon">🎨</div>
+                    <p>输入灵感关键词，点击生成按钮<br>您的专属国风画作将在此呈现</p>
+                </div>
+                
+                <!-- Loading 动画 -->
+                <div class="result-loading hidden" id="resultLoading">
+                    <div class="loading-ink">
+                        <div class="ink-drop"></div>
+                        <div class="ink-ring"></div>
+                        <div class="ink-ring ring2"></div>
+                        <div class="ink-ring ring3"></div>
+                    </div>
+                    <p class="loading-text">AI 正在用心创作中...</p>
+                </div>
+
+                <!-- 结果展示 -->
+                <div class="result-display hidden" id="resultDisplay">
+                    <div class="result-card">
+                        <div class="result-painting-frame">
+                            <img id="resultImage" src="" alt="AI生成画作" class="result-image">
+                            <div class="result-image-fallback">
+                                <span>🎨</span>
+                                <p>画作加载中</p>
+                            </div>
+                        </div>
+                        <div class="result-info">
+                            <h3 class="result-title" id="resultTitle">《青山明月图》</h3>
+                            <div class="result-meta">
+                                <span class="result-style" id="resultStyle">山水画</span>
+                                <span class="result-separator">·</span>
+                                <span class="result-keywords" id="resultKeywords">青山 明月</span>
+                            </div>
+                            <!-- 印章装饰 -->
+                            <div class="result-seal">AI 生成</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-regenerate" id="regenerateBtn">
+                        <span>🔄</span> 再生成一幅
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 关于区域 ==================== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">· 初心所在 ·</span>
+                <h2 class="section-title">关于本项目</h2>
+                <div class="section-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-dot">◆</span>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <div class="about-quote">
+                        <span class="quote-mark">"</span>
+                        <p>以AI为笔，以传统文化为墨，绘就数字时代的新国风画卷</p>
+                    </div>
+                    <p>
+                        <strong>「AI国风绘画创意工坊」</strong> 是一个探索人工智能与中国传统绘画艺术融合的概念项目。
+                        我们相信，技术不应与传统对立，而可以成为传承与创新的桥梁。
+                    </p>
+                    <p>
+                        本项目展示了AI在理解中国传统绘画风格方面的潜力——从山水画的深远意境到工笔画的精微细腻，
+                        AI通过学习大量经典作品，能够捕捉每种风格的精髓，并将其应用于全新的创作中。
+                    </p>
+                    <p class="about-note">
+                        📝 <em>注：当前版本为概念展示，所有展示图片为占位图，实际AI生成的功能将在后续版本中实现。</em>
+                    </p>
+                </div>
+                <div class="about-tech">
+                    <h3>技术栈</h3>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Flexbox</span>
+                        <span class="tech-tag">CSS Grid</span>
+                        <span class="tech-tag">Intersection Observer</span>
+                        <span class="tech-tag">响应式设计</span>
+                        <span class="tech-tag">CSS 动画</span>
+                    </div>
+                    <h3>未来展望</h3>
+                    <ul class="future-list">
+                        <li>✨ 接入真实AI绘画API（如Stable Diffusion）</li>
+                        <li>🎨 支持用户上传参考图进行风格迁移</li>
+                        <li>🖼 画作评论区与社区分享功能</li>
+                        <li>📱 移动端App版本</li>
+                        <li>🏆 国风绘画创作挑战赛</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <div class="footer-pattern"></div>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="footer-logo">🎨 AI国风绘画创意工坊</span>
+                <p class="footer-desc">当千年笔墨遇见AI算法</p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">首页</a>
+                <a href="#gallery">画风鉴赏</a>
+                <a href="#workshop">创意工坊</a>
+                <a href="#about">关于</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 AI国风绘画创意工坊 · 以AI为笔，传承国粹</p>
+                <p class="footer-credit">Made with ❤️ 与对传统文化的敬意</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

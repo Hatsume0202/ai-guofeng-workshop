@@ -1,0 +1,24 @@
+{
+  "name": "ai-guofeng-workshop",
+  "version": "1.0.0",
+  "description": "**AI Chinese-style Painting Creative Workshop**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hatsume0202/ai-guofeng-workshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hatsume0202/ai-guofeng-workshop/issues"
+  },
+  "homepage": "https://github.com/Hatsume0202/ai-guofeng-workshop#readme",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
